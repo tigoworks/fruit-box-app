@@ -1,0 +1,47 @@
+{
+  "name": "fruit-box-app",
+  "commit": {
+    "precheck": {},
+    "selfReview": {},
+    "changeRecords": {
+      "dir": "docs/变更记录",
+      "paths": [
+        "app",
+        "components",
+        "hooks",
+        "lib",
+        "public",
+        "styles",
+        "package.json",
+        ":(top,glob)*.js",
+        ":(top,glob)*.cjs",
+        ":(top,glob)*.mjs",
+        ":(top,glob)*.ts",
+        ":(top,glob)*.tsx",
+        ":(top,glob)*.jsx",
+        ":(top,glob)*.html",
+        ":(top,glob)*.css",
+        ":(top,glob)*.sh",
+        ":(top,glob)*.sql"
+      ]
+    },
+    "metrics": {
+      "types": [
+        "fix",
+        "feat"
+      ]
+    },
+    "tests": {
+      "types": [
+        "fix"
+      ],
+      "paths": [
+        ":(glob)**/test/**",
+        ":(glob)**/tests/**",
+        ":(glob)**/__tests__/**",
+        ":(glob)**/*.test.*",
+        ":(glob)**/*.spec.*"
+      ]
+    }
+  }
+}
